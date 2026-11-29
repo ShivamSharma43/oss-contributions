@@ -1,6 +1,6 @@
 {
  "author": "ShivamSharma43",
- "updatedAt": "2026-11-29T12:47:11+00:00",
+ "updatedAt": "2026-11-29T12:55:40+00:00",
  "searchUrl": "https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3AShivamSharma43+-user%3AShivamSharma43",
  "repos": [
   {
@@ -317,6 +317,39 @@
   }
  ],
  "pullRequests": [
+  {
+   "repo": "k8sgpt-ai/k8sgpt",
+   "number": 1976,
+   "title": "fix: count beta-annotated default StorageClasses in the storage analyzer",
+   "url": "https://github.com/k8sgpt-ai/k8sgpt/pull/1976",
+   "state": "open",
+   "createdAt": "2026-11-29T12:53:48Z",
+   "mergedAt": null,
+   "additions": 68,
+   "deletions": 15
+  },
+  {
+   "repo": "k8sgpt-ai/k8sgpt",
+   "number": 1975,
+   "title": "fix: do not report kube-root-ca.crt as an unused ConfigMap",
+   "url": "https://github.com/k8sgpt-ai/k8sgpt/pull/1975",
+   "state": "open",
+   "createdAt": "2026-11-29T12:53:45Z",
+   "mergedAt": null,
+   "additions": 54,
+   "deletions": 1
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4752,
+   "title": "FIX: Detect indented Perl and Raku module statements in PackageHallucinationScorer",
+   "url": "https://github.com/microsoft/PyRIT/pull/4752",
+   "state": "open",
+   "createdAt": "2026-11-29T12:53:25Z",
+   "mergedAt": null,
+   "additions": 38,
+   "deletions": 2
+  },
   {
    "repo": "a2aproject/a2a-python",
    "number": 1551,
