@@ -1,6 +1,6 @@
 {
  "author": "ShivamSharma43",
- "updatedAt": "2026-11-29T12:44:40+00:00",
+ "updatedAt": "2026-11-29T12:47:11+00:00",
  "searchUrl": "https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3AShivamSharma43+-user%3AShivamSharma43",
  "repos": [
   {
@@ -317,6 +317,17 @@
   }
  ],
  "pullRequests": [
+  {
+   "repo": "a2aproject/a2a-python",
+   "number": 1551,
+   "title": "fix(client): map invalid gRPC status details trailers to A2AClientError",
+   "url": "https://github.com/a2aproject/a2a-python/pull/1551",
+   "state": "open",
+   "createdAt": "2026-11-29T12:46:06Z",
+   "mergedAt": null,
+   "additions": 120,
+   "deletions": 3
+  },
   {
    "repo": "apache/iceberg-go",
    "number": 2753,
