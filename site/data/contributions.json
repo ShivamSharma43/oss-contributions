@@ -1,6 +1,6 @@
 {
  "author": "ShivamSharma43",
- "updatedAt": "2026-11-29T12:22:12+00:00",
+ "updatedAt": "2026-11-29T12:44:40+00:00",
  "searchUrl": "https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3AShivamSharma43+-user%3AShivamSharma43",
  "repos": [
   {
@@ -31,7 +31,7 @@
    "name": "apache/airflow",
    "url": "https://github.com/apache/airflow",
    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-   "stars": 47738,
+   "stars": 47737,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "apache",
@@ -175,7 +175,7 @@
    "name": "livekit/agents",
    "url": "https://github.com/livekit/agents",
    "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
-   "stars": 15404,
+   "stars": 15405,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "livekit",
@@ -235,7 +235,7 @@
    "name": "microsoft/PyRIT",
    "url": "https://github.com/microsoft/PyRIT",
    "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
-   "stars": 5180,
+   "stars": 5181,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "microsoft",
