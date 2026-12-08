@@ -1,6 +1,6 @@
 {
  "author": "ShivamSharma43",
- "updatedAt": "2026-12-07T08:51:56+00:00",
+ "updatedAt": "2026-12-08T11:12:30+00:00",
  "searchUrl": "https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3AShivamSharma43+-user%3AShivamSharma43",
  "repos": [
   {
@@ -19,7 +19,7 @@
    "name": "a2aproject/a2a-python",
    "url": "https://github.com/a2aproject/a2a-python",
    "description": "Official Python SDK for the Agent2Agent (A2A) Protocol",
-   "stars": 2275,
+   "stars": 2277,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "a2aproject",
@@ -31,7 +31,7 @@
    "name": "apache/airflow",
    "url": "https://github.com/apache/airflow",
    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-   "stars": 47858,
+   "stars": 47869,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "apache",
@@ -43,7 +43,7 @@
    "name": "apache/arrow-go",
    "url": "https://github.com/apache/arrow-go",
    "description": "Official Go implementation of Apache Arrow",
-   "stars": 429,
+   "stars": 430,
    "language": "Assembly",
    "languageColor": "#6E4C13",
    "owner": "apache",
@@ -79,7 +79,7 @@
    "name": "apache/iceberg-python",
    "url": "https://github.com/apache/iceberg-python",
    "description": "PyIceberg",
-   "stars": 1174,
+   "stars": 1175,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "apache",
@@ -91,7 +91,7 @@
    "name": "apache/superset",
    "url": "https://github.com/apache/superset",
    "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
-   "stars": 75818,
+   "stars": 75837,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "apache",
@@ -115,7 +115,7 @@
    "name": "docling-project/docling",
    "url": "https://github.com/docling-project/docling",
    "description": "Get your documents ready for gen AI",
-   "stars": 71555,
+   "stars": 71612,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "docling-project",
@@ -139,7 +139,7 @@
    "name": "feast-dev/feast",
    "url": "https://github.com/feast-dev/feast",
    "description": "The Open Source Feature Store for AI/ML",
-   "stars": 7379,
+   "stars": 7381,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "feast-dev",
@@ -163,7 +163,7 @@
    "name": "ipython/ipython",
    "url": "https://github.com/ipython/ipython",
    "description": "Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc.",
-   "stars": 16819,
+   "stars": 16820,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "ipython",
@@ -175,7 +175,7 @@
    "name": "k8sgpt-ai/k8sgpt",
    "url": "https://github.com/k8sgpt-ai/k8sgpt",
    "description": "Giving Kubernetes Superpowers to everyone",
-   "stars": 8372,
+   "stars": 8374,
    "language": "Go",
    "languageColor": "#00ADD8",
    "owner": "k8sgpt-ai",
@@ -187,7 +187,7 @@
    "name": "livekit/agents",
    "url": "https://github.com/livekit/agents",
    "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
-   "stars": 15499,
+   "stars": 15522,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "livekit",
@@ -199,7 +199,7 @@
    "name": "microsoft/agent-framework",
    "url": "https://github.com/microsoft/agent-framework",
    "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
-   "stars": 198,
+   "stars": 225,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "microsoft",
@@ -211,7 +211,7 @@
    "name": "microsoft/agent-governance-toolkit",
    "url": "https://github.com/microsoft/agent-governance-toolkit",
    "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
-   "stars": 6649,
+   "stars": 6654,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "microsoft",
@@ -235,7 +235,7 @@
    "name": "microsoft/kiota",
    "url": "https://github.com/microsoft/kiota",
    "description": "OpenAPI based HTTP Client code generator",
-   "stars": 3856,
+   "stars": 3858,
    "language": "C#",
    "languageColor": "#7355dd",
    "owner": "microsoft",
@@ -247,7 +247,7 @@
    "name": "microsoft/mcp",
    "url": "https://github.com/microsoft/mcp",
    "description": "Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration",
-   "stars": 3918,
+   "stars": 3922,
    "language": "C#",
    "languageColor": "#7355dd",
    "owner": "microsoft",
@@ -259,7 +259,7 @@
    "name": "microsoft/PyRIT",
    "url": "https://github.com/microsoft/PyRIT",
    "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
-   "stars": 5293,
+   "stars": 5302,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "microsoft",
@@ -283,7 +283,7 @@
    "name": "microsoft/typespec",
    "url": "https://github.com/microsoft/typespec",
    "description": "",
-   "stars": 5976,
+   "stars": 5978,
    "language": "Java",
    "languageColor": "#b07219",
    "owner": "microsoft",
@@ -295,7 +295,7 @@
    "name": "NVIDIA-NeMo/Speech",
    "url": "https://github.com/NVIDIA-NeMo/Speech",
    "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
-   "stars": 18819,
+   "stars": 18825,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "NVIDIA-NeMo",
@@ -307,7 +307,7 @@
    "name": "NVIDIA/NeMo-Agent-Toolkit",
    "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
    "description": "The NVIDIA NeMo Agent toolkit is an open-source library for efficiently connecting and optimizing teams of AI agents.",
-   "stars": 2723,
+   "stars": 2725,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "NVIDIA",
@@ -331,7 +331,7 @@
    "name": "pytorch/rl",
    "url": "https://github.com/pytorch/rl",
    "description": "A modular, primitive-first, python-first PyTorch library for Reinforcement Learning.",
-   "stars": 3649,
+   "stars": 3650,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "pytorch",
@@ -343,7 +343,7 @@
    "name": "rsi-gear/gear",
    "url": "https://github.com/rsi-gear/gear",
    "description": "Toolkits for Recursive Self-improvement (RSI). A unified modular framework for harness, model, and training data evolution.",
-   "stars": 584,
+   "stars": 590,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "rsi-gear",
@@ -353,6 +353,270 @@
   }
  ],
  "pullRequests": [
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 5051,
+   "title": "TEST: Pause garbage collection while the markdown injection scans are timed",
+   "url": "https://github.com/microsoft/PyRIT/pull/5051",
+   "state": "open",
+   "createdAt": "2026-12-08T10:09:34Z",
+   "mergedAt": null,
+   "additions": 20,
+   "deletions": 3
+  },
+  {
+   "repo": "feast-dev/feast",
+   "number": 7329,
+   "title": "fix: Keep description, tags and owner on Athena and Oracle sources",
+   "url": "https://github.com/feast-dev/feast/pull/7329",
+   "state": "open",
+   "createdAt": "2026-12-08T09:50:06Z",
+   "mergedAt": null,
+   "additions": 88,
+   "deletions": 4
+  },
+  {
+   "repo": "apache/superset",
+   "number": 47152,
+   "title": "fix(ydb): convert epoch columns with DateTime::FromSeconds",
+   "url": "https://github.com/apache/superset/pull/47152",
+   "state": "open",
+   "createdAt": "2026-12-08T09:49:24Z",
+   "mergedAt": null,
+   "additions": 68,
+   "deletions": 2
+  },
+  {
+   "repo": "apache/devlake",
+   "number": 9489,
+   "title": "fix(azuredevops): remove stale pipelines and tasks on re-conversion",
+   "url": "https://github.com/apache/devlake/pull/9489",
+   "state": "open",
+   "createdAt": "2026-12-08T09:47:19Z",
+   "mergedAt": null,
+   "additions": 125,
+   "deletions": 2
+  },
+  {
+   "repo": "k8sgpt-ai/k8sgpt",
+   "number": 2000,
+   "title": "fix: don't report HTTPRoutes that a selected Gateway listener accepts",
+   "url": "https://github.com/k8sgpt-ai/k8sgpt/pull/2000",
+   "state": "open",
+   "createdAt": "2026-12-08T08:55:37Z",
+   "mergedAt": null,
+   "additions": 159,
+   "deletions": 3
+  },
+  {
+   "repo": "apache/devlake",
+   "number": 9488,
+   "title": "fix(azuredevops): join PR commits, labels and timeline records per connection",
+   "url": "https://github.com/apache/devlake/pull/9488",
+   "state": "open",
+   "createdAt": "2026-12-08T08:46:19Z",
+   "mergedAt": null,
+   "additions": 45,
+   "deletions": 3
+  },
+  {
+   "repo": "apache/superset",
+   "number": 47150,
+   "title": "fix(firebird): use a full timestamp as the base for epoch columns",
+   "url": "https://github.com/apache/superset/pull/47150",
+   "state": "open",
+   "createdAt": "2026-12-08T08:38:41Z",
+   "mergedAt": null,
+   "additions": 55,
+   "deletions": 4
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5127,
+   "title": "fix(salesforce): fetch every page of a subquery result",
+   "url": "https://github.com/elastic/connectors/pull/5127",
+   "state": "open",
+   "createdAt": "2026-12-08T08:37:20Z",
+   "mergedAt": null,
+   "additions": 363,
+   "deletions": 3
+  },
+  {
+   "repo": "apache/superset",
+   "number": 47076,
+   "title": "fix(dremio): keep the time of day when converting epoch columns",
+   "url": "https://github.com/apache/superset/pull/47076",
+   "state": "merged",
+   "createdAt": "2026-12-07T13:12:51Z",
+   "mergedAt": "2026-12-08T07:40:56Z",
+   "additions": 10,
+   "deletions": 1
+  },
+  {
+   "repo": "apache/devlake",
+   "number": 9485,
+   "title": "fix(circleci): use the project slug for cicd_tasks.cicd_scope_id",
+   "url": "https://github.com/apache/devlake/pull/9485",
+   "state": "merged",
+   "createdAt": "2026-12-07T06:59:13Z",
+   "mergedAt": "2026-12-08T07:33:32Z",
+   "additions": 117,
+   "deletions": 46
+  },
+  {
+   "repo": "apache/devlake",
+   "number": 9477,
+   "title": "fix(jenkins): leave finished_date empty for running stages",
+   "url": "https://github.com/apache/devlake/pull/9477",
+   "state": "merged",
+   "createdAt": "2026-12-03T14:07:34Z",
+   "mergedAt": "2026-12-08T07:16:30Z",
+   "additions": 56,
+   "deletions": 3
+  },
+  {
+   "repo": "apache/devlake",
+   "number": 9475,
+   "title": "fix(jenkins): mark failed and aborted stages as DONE",
+   "url": "https://github.com/apache/devlake/pull/9475",
+   "state": "merged",
+   "createdAt": "2026-12-02T11:54:53Z",
+   "mergedAt": "2026-12-08T07:16:10Z",
+   "additions": 63,
+   "deletions": 10
+  },
+  {
+   "repo": "k8sgpt-ai/k8sgpt",
+   "number": 1997,
+   "title": "fix: skip the HTTPRoute listener check when the Gateway lookup fails",
+   "url": "https://github.com/k8sgpt-ai/k8sgpt/pull/1997",
+   "state": "merged",
+   "createdAt": "2026-12-07T12:50:11Z",
+   "mergedAt": "2026-12-08T07:15:45Z",
+   "additions": 62,
+   "deletions": 0
+  },
+  {
+   "repo": "apache/devlake",
+   "number": 9474,
+   "title": "fix(gitee): read the page count from the total_page header",
+   "url": "https://github.com/apache/devlake/pull/9474",
+   "state": "merged",
+   "createdAt": "2026-12-02T06:53:11Z",
+   "mergedAt": "2026-12-08T06:54:21Z",
+   "additions": 75,
+   "deletions": 1
+  },
+  {
+   "repo": "apache/superset",
+   "number": 47075,
+   "title": "fix(hana): use valid HANA SQL to convert epoch columns",
+   "url": "https://github.com/apache/superset/pull/47075",
+   "state": "merged",
+   "createdAt": "2026-12-07T12:52:15Z",
+   "mergedAt": "2026-12-08T01:58:48Z",
+   "additions": 19,
+   "deletions": 0
+  },
+  {
+   "repo": "apache/iceberg-go",
+   "number": 2717,
+   "title": "fix: write temporal column defaults as ISO-8601 strings",
+   "url": "https://github.com/apache/iceberg-go/pull/2717",
+   "state": "merged",
+   "createdAt": "2026-11-26T08:20:30Z",
+   "mergedAt": "2026-12-07T21:16:35Z",
+   "additions": 503,
+   "deletions": 22
+  },
+  {
+   "repo": "apache/superset",
+   "number": 47030,
+   "title": "fix(denodo): pass milliseconds to GETTIMEFROMMILLIS for epoch columns",
+   "url": "https://github.com/apache/superset/pull/47030",
+   "state": "merged",
+   "createdAt": "2026-12-06T18:23:10Z",
+   "mergedAt": "2026-12-07T19:53:58Z",
+   "additions": 17,
+   "deletions": 7
+  },
+  {
+   "repo": "apache/superset",
+   "number": 46899,
+   "title": "fix(export): write URL-like strings as text in Excel exports",
+   "url": "https://github.com/apache/superset/pull/46899",
+   "state": "merged",
+   "createdAt": "2026-12-04T10:18:33Z",
+   "mergedAt": "2026-12-07T18:25:29Z",
+   "additions": 49,
+   "deletions": 2
+  },
+  {
+   "repo": "feast-dev/feast",
+   "number": 7321,
+   "title": "fix: Keep an OnDemandFeatureView's track_metrics when it is re-applied",
+   "url": "https://github.com/feast-dev/feast/pull/7321",
+   "state": "open",
+   "createdAt": "2026-12-07T12:52:20Z",
+   "mergedAt": null,
+   "additions": 53,
+   "deletions": 0
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5124,
+   "title": "fix(network_drive): retry a closed connection for one folder, not the whole share",
+   "url": "https://github.com/elastic/connectors/pull/5124",
+   "state": "open",
+   "createdAt": "2026-12-07T12:49:04Z",
+   "mergedAt": null,
+   "additions": 178,
+   "deletions": 40
+  },
+  {
+   "repo": "a2aproject/a2a-go",
+   "number": 607,
+   "title": "fix(a2av0): send v0.3 results for push config list and delete over JSON-RPC",
+   "url": "https://github.com/a2aproject/a2a-go/pull/607",
+   "state": "merged",
+   "createdAt": "2026-11-17T05:57:02Z",
+   "mergedAt": "2026-12-07T11:36:09Z",
+   "additions": 57,
+   "deletions": 1
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5093,
+   "title": "fix(outlook): retry a failed users page without starting over",
+   "url": "https://github.com/elastic/connectors/pull/5093",
+   "state": "merged",
+   "createdAt": "2026-12-03T19:03:23Z",
+   "mergedAt": "2026-12-07T10:11:38Z",
+   "additions": 68,
+   "deletions": 17
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5101,
+   "title": "fix(onedrive): page a user's groups when $expand returns 20 of them",
+   "url": "https://github.com/elastic/connectors/pull/5101",
+   "state": "merged",
+   "createdAt": "2026-12-06T18:12:50Z",
+   "mergedAt": "2026-12-07T09:49:51Z",
+   "additions": 38,
+   "deletions": 1
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5111,
+   "title": "fix(github): walk sub-trees when the recursive file tree is truncated",
+   "url": "https://github.com/elastic/connectors/pull/5111",
+   "state": "merged",
+   "createdAt": "2026-12-07T06:57:33Z",
+   "mergedAt": "2026-12-07T09:46:34Z",
+   "additions": 74,
+   "deletions": 7
+  },
   {
    "repo": "k8sgpt-ai/k8sgpt",
    "number": 1993,
@@ -372,7 +636,7 @@
    "state": "open",
    "createdAt": "2026-12-07T06:59:52Z",
    "mergedAt": null,
-   "additions": 20,
+   "additions": 21,
    "deletions": 5
   },
   {
@@ -387,39 +651,6 @@
    "deletions": 3
   },
   {
-   "repo": "apache/devlake",
-   "number": 9485,
-   "title": "fix(circleci): use the project slug for cicd_tasks.cicd_scope_id",
-   "url": "https://github.com/apache/devlake/pull/9485",
-   "state": "open",
-   "createdAt": "2026-12-07T06:59:13Z",
-   "mergedAt": null,
-   "additions": 117,
-   "deletions": 46
-  },
-  {
-   "repo": "elastic/connectors",
-   "number": 5111,
-   "title": "fix(github): walk sub-trees when the recursive file tree is truncated",
-   "url": "https://github.com/elastic/connectors/pull/5111",
-   "state": "open",
-   "createdAt": "2026-12-07T06:57:33Z",
-   "mergedAt": null,
-   "additions": 74,
-   "deletions": 7
-  },
-  {
-   "repo": "apache/superset",
-   "number": 47030,
-   "title": "fix(denodo): pass milliseconds to GETTIMEFROMMILLIS for epoch columns",
-   "url": "https://github.com/apache/superset/pull/47030",
-   "state": "open",
-   "createdAt": "2026-12-06T18:23:10Z",
-   "mergedAt": null,
-   "additions": 17,
-   "deletions": 7
-  },
-  {
    "repo": "feast-dev/feast",
    "number": 7317,
    "title": "fix: Compare logging_config in FeatureService equality",
@@ -429,17 +660,6 @@
    "mergedAt": null,
    "additions": 54,
    "deletions": 2
-  },
-  {
-   "repo": "elastic/connectors",
-   "number": 5101,
-   "title": "fix(onedrive): page a user's groups when $expand returns 20 of them",
-   "url": "https://github.com/elastic/connectors/pull/5101",
-   "state": "open",
-   "createdAt": "2026-12-06T18:12:50Z",
-   "mergedAt": null,
-   "additions": 38,
-   "deletions": 1
   },
   {
    "repo": "microsoft/PyRIT",
@@ -541,17 +761,6 @@
    "deletions": 3
   },
   {
-   "repo": "apache/superset",
-   "number": 46899,
-   "title": "fix(export): write URL-like strings as text in Excel exports",
-   "url": "https://github.com/apache/superset/pull/46899",
-   "state": "open",
-   "createdAt": "2026-12-04T10:18:33Z",
-   "mergedAt": null,
-   "additions": 49,
-   "deletions": 2
-  },
-  {
    "repo": "pytorch/rl",
    "number": 4818,
    "title": "[BugFix] Accept ellipsis and integer scalars when indexing ensembles",
@@ -607,17 +816,6 @@
    "deletions": 4
   },
   {
-   "repo": "elastic/connectors",
-   "number": 5093,
-   "title": "fix(outlook): retry a failed users page without starting over",
-   "url": "https://github.com/elastic/connectors/pull/5093",
-   "state": "open",
-   "createdAt": "2026-12-03T19:03:23Z",
-   "mergedAt": null,
-   "additions": 68,
-   "deletions": 17
-  },
-  {
    "repo": "apache/arrow-go",
    "number": 1706,
    "title": "fix(arrow/csv): write and read time32 columns",
@@ -627,17 +825,6 @@
    "mergedAt": "2026-12-03T18:44:31Z",
    "additions": 110,
    "deletions": 0
-  },
-  {
-   "repo": "apache/devlake",
-   "number": 9477,
-   "title": "fix(jenkins): leave finished_date empty for running stages",
-   "url": "https://github.com/apache/devlake/pull/9477",
-   "state": "open",
-   "createdAt": "2026-12-03T14:07:34Z",
-   "mergedAt": null,
-   "additions": 56,
-   "deletions": 3
   },
   {
    "repo": "feast-dev/feast",
@@ -761,17 +948,6 @@
    "deletions": 6
   },
   {
-   "repo": "apache/devlake",
-   "number": 9475,
-   "title": "fix(jenkins): mark failed and aborted stages as DONE",
-   "url": "https://github.com/apache/devlake/pull/9475",
-   "state": "open",
-   "createdAt": "2026-12-02T11:54:53Z",
-   "mergedAt": null,
-   "additions": 63,
-   "deletions": 10
-  },
-  {
    "repo": "k8sgpt-ai/k8sgpt",
    "number": 1981,
    "title": "fix: report Subscriptions in the UpgradeFailed state",
@@ -781,17 +957,6 @@
    "mergedAt": "2026-12-02T07:17:39Z",
    "additions": 55,
    "deletions": 2
-  },
-  {
-   "repo": "apache/devlake",
-   "number": 9474,
-   "title": "fix(gitee): read the page count from the total_page header",
-   "url": "https://github.com/apache/devlake/pull/9474",
-   "state": "open",
-   "createdAt": "2026-12-02T06:53:11Z",
-   "mergedAt": null,
-   "additions": 75,
-   "deletions": 1
   },
   {
    "repo": "feast-dev/feast",
@@ -1276,17 +1441,6 @@
    "mergedAt": "2026-11-26T18:21:05Z",
    "additions": 70,
    "deletions": 0
-  },
-  {
-   "repo": "apache/iceberg-go",
-   "number": 2717,
-   "title": "fix: write temporal column defaults as ISO-8601 strings",
-   "url": "https://github.com/apache/iceberg-go/pull/2717",
-   "state": "open",
-   "createdAt": "2026-11-26T08:20:30Z",
-   "mergedAt": null,
-   "additions": 503,
-   "deletions": 22
   },
   {
    "repo": "apache/devlake",
@@ -1859,17 +2013,6 @@
    "mergedAt": "2026-11-17T07:46:06Z",
    "additions": 368,
    "deletions": 77
-  },
-  {
-   "repo": "a2aproject/a2a-go",
-   "number": 607,
-   "title": "fix(a2av0): send v0.3 results for push config list and delete over JSON-RPC",
-   "url": "https://github.com/a2aproject/a2a-go/pull/607",
-   "state": "open",
-   "createdAt": "2026-11-17T05:57:02Z",
-   "mergedAt": null,
-   "additions": 57,
-   "deletions": 1
   },
   {
    "repo": "microsoft/edge-ai",
@@ -5234,8 +5377,8 @@
    "state": "open",
    "createdAt": "2026-10-08T06:17:59Z",
    "mergedAt": null,
-   "additions": 184,
-   "deletions": 12
+   "additions": 220,
+   "deletions": 15
   },
   {
    "repo": "microsoft/kiota",
@@ -5245,8 +5388,8 @@
    "state": "open",
    "createdAt": "2026-10-08T06:15:05Z",
    "mergedAt": null,
-   "additions": 293,
-   "deletions": 14
+   "additions": 339,
+   "deletions": 15
   },
   {
    "repo": "microsoft/mcp",
