@@ -1,13 +1,13 @@
 {
  "author": "ShivamSharma43",
- "updatedAt": "2026-12-28T07:19:34+00:00",
+ "updatedAt": "2026-12-29T07:37:49+00:00",
  "searchUrl": "https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+author%3AShivamSharma43+-user%3AShivamSharma43",
  "repos": [
   {
    "name": "a2aproject/a2a-go",
    "url": "https://github.com/a2aproject/a2a-go",
    "description": "Golang SDK for A2A Protocol",
-   "stars": 533,
+   "stars": 535,
    "language": "Go",
    "languageColor": "#00ADD8",
    "owner": "a2aproject",
@@ -19,7 +19,7 @@
    "name": "a2aproject/a2a-python",
    "url": "https://github.com/a2aproject/a2a-python",
    "description": "Official Python SDK for the Agent2Agent (A2A) Protocol",
-   "stars": 2303,
+   "stars": 2304,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "a2aproject",
@@ -31,7 +31,7 @@
    "name": "apache/airflow",
    "url": "https://github.com/apache/airflow",
    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-   "stars": 48108,
+   "stars": 48114,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "apache",
@@ -55,7 +55,7 @@
    "name": "apache/devlake",
    "url": "https://github.com/apache/devlake",
    "description": "Apache DevLake is an open-source dev data platform to ingest, analyze, and visualize the fragmented data from DevOps tools, extracting insights for engineering excellence, developer experience, and community growth.",
-   "stars": 3230,
+   "stars": 3231,
    "language": "Go",
    "languageColor": "#00ADD8",
    "owner": "apache",
@@ -79,7 +79,7 @@
    "name": "apache/iceberg-python",
    "url": "https://github.com/apache/iceberg-python",
    "description": "PyIceberg",
-   "stars": 1192,
+   "stars": 1193,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "apache",
@@ -91,7 +91,7 @@
    "name": "apache/superset",
    "url": "https://github.com/apache/superset",
    "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
-   "stars": 76158,
+   "stars": 76165,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "apache",
@@ -115,7 +115,7 @@
    "name": "docling-project/docling",
    "url": "https://github.com/docling-project/docling",
    "description": "Get your documents ready for gen AI",
-   "stars": 72515,
+   "stars": 72555,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "docling-project",
@@ -139,7 +139,7 @@
    "name": "feast-dev/feast",
    "url": "https://github.com/feast-dev/feast",
    "description": "The Open Source Feature Store for AI/ML",
-   "stars": 7414,
+   "stars": 7418,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "feast-dev",
@@ -163,7 +163,7 @@
    "name": "ipython/ipython",
    "url": "https://github.com/ipython/ipython",
    "description": "Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc.",
-   "stars": 16828,
+   "stars": 16830,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "ipython",
@@ -175,7 +175,7 @@
    "name": "k8sgpt-ai/k8sgpt",
    "url": "https://github.com/k8sgpt-ai/k8sgpt",
    "description": "Giving Kubernetes Superpowers to everyone",
-   "stars": 8411,
+   "stars": 8413,
    "language": "Go",
    "languageColor": "#00ADD8",
    "owner": "k8sgpt-ai",
@@ -187,7 +187,7 @@
    "name": "livekit/agents",
    "url": "https://github.com/livekit/agents",
    "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
-   "stars": 16084,
+   "stars": 16104,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "livekit",
@@ -199,7 +199,7 @@
    "name": "microsoft/agent-framework",
    "url": "https://github.com/microsoft/agent-framework",
    "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
-   "stars": 527,
+   "stars": 540,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "microsoft",
@@ -211,7 +211,7 @@
    "name": "microsoft/agent-governance-toolkit",
    "url": "https://github.com/microsoft/agent-governance-toolkit",
    "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
-   "stars": 6868,
+   "stars": 6874,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "microsoft",
@@ -247,7 +247,7 @@
    "name": "microsoft/mcp",
    "url": "https://github.com/microsoft/mcp",
    "description": "Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration",
-   "stars": 3960,
+   "stars": 3964,
    "language": "C#",
    "languageColor": "#7355dd",
    "owner": "microsoft",
@@ -259,7 +259,7 @@
    "name": "microsoft/PyRIT",
    "url": "https://github.com/microsoft/PyRIT",
    "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
-   "stars": 5465,
+   "stars": 5476,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "microsoft",
@@ -295,7 +295,7 @@
    "name": "NVIDIA-NeMo/Speech",
    "url": "https://github.com/NVIDIA-NeMo/Speech",
    "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
-   "stars": 18879,
+   "stars": 18884,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "NVIDIA-NeMo",
@@ -307,7 +307,7 @@
    "name": "NVIDIA/NeMo-Agent-Toolkit",
    "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit",
    "description": "The NVIDIA NeMo Agent toolkit is an open-source library for efficiently connecting and optimizing teams of AI agents.",
-   "stars": 2726,
+   "stars": 2725,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "NVIDIA",
@@ -319,7 +319,7 @@
    "name": "open-telemetry/opentelemetry-operator",
    "url": "https://github.com/open-telemetry/opentelemetry-operator",
    "description": "Kubernetes Operator for OpenTelemetry Collector",
-   "stars": 1802,
+   "stars": 1801,
    "language": "Go",
    "languageColor": "#00ADD8",
    "owner": "open-telemetry",
@@ -343,7 +343,7 @@
    "name": "rsi-gear/gear",
    "url": "https://github.com/rsi-gear/gear",
    "description": "Toolkits for Recursive Self-improvement (RSI). A unified modular framework for harness, model, and training data evolution.",
-   "stars": 797,
+   "stars": 802,
    "language": "Python",
    "languageColor": "#3572A5",
    "owner": "rsi-gear",
@@ -353,6 +353,138 @@
   }
  ],
  "pullRequests": [
+  {
+   "repo": "k8sgpt-ai/k8sgpt",
+   "number": 2085,
+   "title": "fix: report a failed pod create behind running StatefulSet pods",
+   "url": "https://github.com/k8sgpt-ai/k8sgpt/pull/2085",
+   "state": "merged",
+   "createdAt": "2026-12-29T06:53:48Z",
+   "mergedAt": "2026-12-29T07:21:18Z",
+   "additions": 89,
+   "deletions": 1
+  },
+  {
+   "repo": "k8sgpt-ai/k8sgpt",
+   "number": 2000,
+   "title": "fix: don't report HTTPRoutes that a selected Gateway listener accepts",
+   "url": "https://github.com/k8sgpt-ai/k8sgpt/pull/2000",
+   "state": "merged",
+   "createdAt": "2026-12-08T08:55:37Z",
+   "mergedAt": "2026-12-29T07:20:16Z",
+   "additions": 228,
+   "deletions": 3
+  },
+  {
+   "repo": "apache/superset",
+   "number": 48917,
+   "title": "fix(impala): convert epoch_ms/epoch_us columns without a DOUBLE argument",
+   "url": "https://github.com/apache/superset/pull/48917",
+   "state": "open",
+   "createdAt": "2026-12-29T06:55:28Z",
+   "mergedAt": null,
+   "additions": 62,
+   "deletions": 0
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5350,
+   "title": "fix(jira): fail the sync when a project or issue request fails",
+   "url": "https://github.com/elastic/connectors/pull/5350",
+   "state": "open",
+   "createdAt": "2026-12-29T06:46:47Z",
+   "mergedAt": null,
+   "additions": 79,
+   "deletions": 8
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5349,
+   "title": "fix(sharepoint_server): fail the sync when a listing page fails",
+   "url": "https://github.com/elastic/connectors/pull/5349",
+   "state": "open",
+   "createdAt": "2026-12-29T06:44:32Z",
+   "mergedAt": null,
+   "additions": 353,
+   "deletions": 112
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5329,
+   "title": "fix(dropbox): fail the sync when a listing page fails",
+   "url": "https://github.com/elastic/connectors/pull/5329",
+   "state": "merged",
+   "createdAt": "2026-12-28T08:01:08Z",
+   "mergedAt": "2026-12-28T09:30:02Z",
+   "additions": 306,
+   "deletions": 13
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5327,
+   "title": "fix(confluence): fail the sync when a listing page fails",
+   "url": "https://github.com/elastic/connectors/pull/5327",
+   "state": "merged",
+   "createdAt": "2026-12-28T06:39:40Z",
+   "mergedAt": "2026-12-28T09:29:45Z",
+   "additions": 192,
+   "deletions": 25
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5324,
+   "title": "fix(jira): fail the sync when an issue search page fails",
+   "url": "https://github.com/elastic/connectors/pull/5324",
+   "state": "merged",
+   "createdAt": "2026-12-27T14:46:55Z",
+   "mergedAt": "2026-12-28T09:21:49Z",
+   "additions": 224,
+   "deletions": 2
+  },
+  {
+   "repo": "elastic/connectors",
+   "number": 5323,
+   "title": "fix(gitlab): fail the sync when a listing page fails",
+   "url": "https://github.com/elastic/connectors/pull/5323",
+   "state": "merged",
+   "createdAt": "2026-12-26T06:32:26Z",
+   "mergedAt": "2026-12-28T09:05:27Z",
+   "additions": 703,
+   "deletions": 142
+  },
+  {
+   "repo": "apache/arrow-go",
+   "number": 2043,
+   "title": "fix(arrow/array): append through AppendWithSize on fixed-size list builders",
+   "url": "https://github.com/apache/arrow-go/pull/2043",
+   "state": "open",
+   "createdAt": "2026-12-28T08:15:26Z",
+   "mergedAt": null,
+   "additions": 40,
+   "deletions": 0
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 5735,
+   "title": "FIX: Apply with_value_source to both children of the fallback scorers",
+   "url": "https://github.com/microsoft/PyRIT/pull/5735",
+   "state": "open",
+   "createdAt": "2026-12-28T08:11:42Z",
+   "mergedAt": null,
+   "additions": 100,
+   "deletions": 1
+  },
+  {
+   "repo": "apache/devlake",
+   "number": 9592,
+   "title": "fix(jenkins): count NOT_BUILT builds as failed",
+   "url": "https://github.com/apache/devlake/pull/9592",
+   "state": "open",
+   "createdAt": "2026-12-28T08:03:55Z",
+   "mergedAt": null,
+   "additions": 65,
+   "deletions": 17
+  },
   {
    "repo": "apache/superset",
    "number": 48809,
@@ -376,17 +508,6 @@
    "deletions": 15
   },
   {
-   "repo": "elastic/connectors",
-   "number": 5327,
-   "title": "fix(confluence): fail the sync when a listing page fails",
-   "url": "https://github.com/elastic/connectors/pull/5327",
-   "state": "open",
-   "createdAt": "2026-12-28T06:39:40Z",
-   "mergedAt": null,
-   "additions": 192,
-   "deletions": 25
-  },
-  {
    "repo": "apache/superset",
    "number": 48762,
    "title": "fix(redshift): keep milliseconds and microseconds in epoch_ms/epoch_us columns",
@@ -406,17 +527,6 @@
    "createdAt": "2026-10-26T14:41:38Z",
    "mergedAt": "2026-12-27T17:52:45Z",
    "additions": 19,
-   "deletions": 2
-  },
-  {
-   "repo": "elastic/connectors",
-   "number": 5324,
-   "title": "fix(jira): fail the sync when an issue search page fails",
-   "url": "https://github.com/elastic/connectors/pull/5324",
-   "state": "open",
-   "createdAt": "2026-12-27T14:46:55Z",
-   "mergedAt": null,
-   "additions": 224,
    "deletions": 2
   },
   {
@@ -450,7 +560,7 @@
    "createdAt": "2026-12-27T14:33:48Z",
    "mergedAt": null,
    "additions": 93,
-   "deletions": 2
+   "deletions": 3
   },
   {
    "repo": "apache/devlake",
@@ -550,17 +660,6 @@
    "mergedAt": null,
    "additions": 31,
    "deletions": 2
-  },
-  {
-   "repo": "elastic/connectors",
-   "number": 5323,
-   "title": "fix(gitlab): fail the sync when a listing page fails",
-   "url": "https://github.com/elastic/connectors/pull/5323",
-   "state": "open",
-   "createdAt": "2026-12-26T06:32:26Z",
-   "mergedAt": null,
-   "additions": 703,
-   "deletions": 142
   },
   {
    "repo": "microsoft/PyRIT",
@@ -1038,13 +1137,13 @@
   {
    "repo": "feast-dev/feast",
    "number": 7334,
-   "title": "fix: Read back permissions that use the default AllowAll policy",
+   "title": "fix: Store AllowAll as an explicit policy so permissions can be read back",
    "url": "https://github.com/feast-dev/feast/pull/7334",
    "state": "open",
    "createdAt": "2026-12-09T13:47:40Z",
    "mergedAt": null,
-   "additions": 14,
-   "deletions": 1
+   "additions": 140,
+   "deletions": 19
   },
   {
    "repo": "microsoft/PyRIT",
@@ -1111,17 +1210,6 @@
    "mergedAt": "2026-12-08T13:38:48Z",
    "additions": 178,
    "deletions": 40
-  },
-  {
-   "repo": "k8sgpt-ai/k8sgpt",
-   "number": 2000,
-   "title": "fix: don't report HTTPRoutes that a selected Gateway listener accepts",
-   "url": "https://github.com/k8sgpt-ai/k8sgpt/pull/2000",
-   "state": "open",
-   "createdAt": "2026-12-08T08:55:37Z",
-   "mergedAt": null,
-   "additions": 159,
-   "deletions": 3
   },
   {
    "repo": "apache/superset",
@@ -2818,17 +2906,6 @@
    "deletions": 1
   },
   {
-   "repo": "open-telemetry/opentelemetry-operator",
-   "number": 5931,
-   "title": "Apply ipFamilies and ipFamilyPolicy to the collector extension Service",
-   "url": "https://github.com/open-telemetry/opentelemetry-operator/pull/5931",
-   "state": "open",
-   "createdAt": "2026-11-13T07:27:21Z",
-   "mergedAt": null,
-   "additions": 127,
-   "deletions": 0
-  },
-  {
    "repo": "NVIDIA/NeMo-Agent-Toolkit",
    "number": 2599,
    "title": "fix(crewai): close failed LLM and tool steps in the profiler",
@@ -3496,8 +3573,8 @@
    "state": "open",
    "createdAt": "2026-11-05T12:45:39Z",
    "mergedAt": null,
-   "additions": 204,
-   "deletions": 46
+   "additions": 217,
+   "deletions": 45
   },
   {
    "repo": "microsoft/agent-governance-toolkit",
